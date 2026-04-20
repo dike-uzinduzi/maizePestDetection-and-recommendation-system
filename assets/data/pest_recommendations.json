@@ -1,0 +1,22 @@
+{
+  "aphids": {
+    "riskLevel": "Medium",
+    "immediateAction": "Inspect affected leaves and apply a suitable aphid treatment approved for maize.",
+    "preventiveMeasures": "Check plants regularly, remove weeds, and encourage beneficial insects."
+  },
+  "armyworm": {
+    "riskLevel": "High",
+    "immediateAction": "Inspect maize whorls immediately and apply recommended fall armyworm control measures early.",
+    "preventiveMeasures": "Scout fields frequently and act before infestation spreads."
+  },
+  "grasshopper": {
+    "riskLevel": "Medium",
+    "immediateAction": "Remove visible insects where possible and use an appropriate control method if damage increases.",
+    "preventiveMeasures": "Keep field edges clean and monitor crops during dry periods."
+  },
+  "beetlex": {
+    "riskLevel": "Low to Medium",
+    "immediateAction": "Inspect leaves and stems and apply a suitable beetle management method when needed.",
+    "preventiveMeasures": "Use routine field checks and good sanitation practices."
+  }
+}

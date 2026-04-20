@@ -1,0 +1,4 @@
+aphids
+grasshopper
+armyworm
+beetlex
